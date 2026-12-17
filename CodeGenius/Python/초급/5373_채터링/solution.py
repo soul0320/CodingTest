@@ -1,0 +1,1 @@
+n,k,s=open(0).read().split();print(''.join(c*int(k)for c in s))
