@@ -1,0 +1,1 @@
+s=[*map(int,input().split())];print('FP'[min(s)>=40 and sum(s)>=300])
