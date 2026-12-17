@@ -1,0 +1,1 @@
+print(['bottom','top']['.5'in input()])
