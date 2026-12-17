@@ -1,0 +1,1 @@
+n=int(input());print(n if n%3<1else 3*n)
