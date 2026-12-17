@@ -1,0 +1,1 @@
+print(['jjajangmyeon','jjamppong','jjajangmyeon','bokkeumbap'][int(input())%4])
