@@ -1,0 +1,1 @@
+n,*v=map(int,open(0).read().split());print(sum(max(v[i:i+3])for i in range(0,3*n,3)))
