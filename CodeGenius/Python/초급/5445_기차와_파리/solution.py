@@ -1,0 +1,1 @@
+x,y,z=map(int,input().split());print(x*z//(2*y))
