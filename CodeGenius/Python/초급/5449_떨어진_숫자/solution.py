@@ -1,0 +1,1 @@
+a,b=open(0).read().split();print(['NO','YES'][sorted(a)==sorted(b)])
