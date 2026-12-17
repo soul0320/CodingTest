@@ -1,0 +1,1 @@
+a,b=map(int,input().split());d=(b-a)%60;print(min(d,60-d))
