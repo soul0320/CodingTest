@@ -1,0 +1,1 @@
+for x in open(0).read().split()[1:]:print('RL'[int(x)%2])
