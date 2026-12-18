@@ -1,0 +1,1 @@
+l,r=map(int,input().split());k=max(r-2*l,-1);print((k+1)*(k+2)//2)
