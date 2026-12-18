@@ -1,0 +1,1 @@
+s=input().strip();v=(sum(int(s[i:i+2],16)for i in(1,3,5))+1)//3;print('#'+('%02X'%v)*3)
